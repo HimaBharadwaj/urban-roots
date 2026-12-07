@@ -1,7 +1,5 @@
-# Urban Roots
+# Urban Roots (moved)
 
-Website for Urban Roots — a hydroponic farm in JP Nagar, Bengaluru growing pesticide-free lettuce, basil, microgreens and leafy greens.
+The Urban Roots website now lives at https://urbanroots-blr.github.io/ (repo: urbanroots-blr/urbanroots-blr.github.io).
 
-Live site: https://urbanroots-blr.github.io/
-
-Static site (HTML, GSAP, Lenis), served by GitHub Pages from the `gh-pages` branch A workflow copies `main` to `gh-pages` on every push, so edit `main` and the site updates in about a minute.
+This repo only forwards visitors from the old address himabharadwaj.github.io/urban-roots to the new one.
