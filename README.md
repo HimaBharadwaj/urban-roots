@@ -4,4 +4,4 @@ Website for Urban Roots — a hydroponic farm in JP Nagar, Bengaluru growing pes
 
 Live site: https://himabharadwaj.github.io/Urban-roots/
 
-Static site (HTML, GSAP, Lenis), served by GitHub Pages from the `gh-pages` branch (keep `main` and `gh-pages` in sync).
+Static site (HTML, GSAP, Lenis), served by GitHub Pages from the `gh-pages` branch A workflow copies `main` to `gh-pages` on every push, so edit `main` and the site updates in about a minute.
